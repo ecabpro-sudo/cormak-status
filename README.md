@@ -4,8 +4,8 @@ Last sample / Последняя проверка **2026-12-17 06:22 UTC**
 
 Endpoint | Latest / Сейчас | Successful checks / Успешные проверки (last 96 samples)
 ---|---|---
-cormak.app | OK | 1/1 (1.00%)
-app.cormak.app | OK | 1/1 (1.00%)
+cormak.app | OK | 1/1 (100.00%)
+app.cormak.app | OK | 1/1 (100.00%)
 
 ## Incident history / История инцидентов
 

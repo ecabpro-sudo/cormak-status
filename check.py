@@ -29,7 +29,7 @@ lines=['# Cormak · Service status / Статус сервиса','',f'Last samp
 for i,host in enumerate(['cormak.app','app.cormak.app'],1):
     sample=rows[-96:]
     ok=sum(row[i]=='OK' for row in sample)
-    lines.append(f'{host} | {rows[-1][i]} | {ok}/{len(sample)} ({ok/len(sample):.2f}%)')
+    lines.append(f'{host} | {rows[-1][i]} | {ok}/{len(sample)} ({100*ok/len(sample):.2f}%)')
     prev='OK'
     for row in rows:
         if row[i]!=prev:
