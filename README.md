@@ -1,11 +1,11 @@
 # Cormak · Service status / Статус сервиса
 
-Last sample / Последняя проверка **2026-12-18 22:29 UTC**
+Last sample / Последняя проверка **2026-12-19 01:37 UTC**
 
 Endpoint | Latest / Сейчас | Successful checks / Успешные проверки (last 96 samples)
 ---|---|---
-cormak.app | OK | 10/10 (100.00%)
-app.cormak.app | OK | 10/10 (100.00%)
+cormak.app | OK | 11/11 (100.00%)
+app.cormak.app | OK | 11/11 (100.00%)
 
 ## Incident history / История инцидентов
 
